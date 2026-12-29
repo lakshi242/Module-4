@@ -28,11 +28,16 @@ To write a Python program that sorts a dictionary's:
 6. **End the program.**
 
 ---
-
 ## 🧪Program
-Add Code here
-
+```
+data=eval(input())
+sort=dict(sorted(data.items()))
+print("Keys and Values sorted in alphabetical order by the key")
+for key, value in sort.items():
+    print(f"({key}, {value}) ",end="")
+```
 ## Sample Output
+<img width="1190" height="110" alt="519743713-60187fa8-2dbe-49e8-9e3e-29fb1d62500f" src="https://github.com/user-attachments/assets/5c56c8d8-4dcb-43a0-afa4-4dffb4faf55d" />
 
 ## Result
-
+Thus the program executed successfully.
